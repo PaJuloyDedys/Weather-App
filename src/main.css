@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../public/fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --breakpoint-lg: 65rem;
+  --breakpoint-md: 49rem;
+  --breakpoint-sm: 426px;
+}
+
+:root {
+  --blue-color-1: hsl(233, 67%, 56%);
+  --blue-color-2: hsl(248, 70%, 36%);
+
+  --neutral-9: hsl(243, 96%, 9%);
+  --neutral-8: hsl(243, 27%, 20%);
+  --neutral-7: hsl(243, 23%, 24%);
+  --neutral-65: hsl(244, 23%, 30%);
+  --neutral-6: hsl(243, 23%, 30%);
+  --neutral-5: hsl(242, 11%, 52%);
+  --neutral-3: hsl(240, 6%, 70%);
+  --neutral-2: hsl(250, 6%, 84%);
+  --neutral-0: hsl(0, 0%, 100%);
+
+  --orange-color-1: hsl(28, 100%, 52%);
+
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-bricolage: "Bricolage Grotesque", sans-serif;
+}
